@@ -2,6 +2,20 @@
 
 > Professional Linux system diagnostics, security auditing, and optimization CLI tool.
 
+## Support
+
+If Linux Doctor helps you, consider supporting the project:
+
+**GitHub Sponsors:** https://github.com/sponsors/linuxdoctor213
+**Web Download:** https://send-christina-conclude-butterfly.trycloudflare.com
+
+**Donate Crypto:**
+- **Bitcoin (Legacy):** `1FJfTzCsnHDJbW9Nmf4cHLr8sNgMA567xV`
+- **Bitcoin (SegWit):** `3LptXh2hNNhxVS1MRAe2RhpWY57g5WoPwo`
+- **Ethereum:** `0x7625b7a47beaa21ab593d0d31c6b3520db2810fb`
+- **Litecoin:** `LVE5ofzuPzacrkqvyZovwp3m3bxXyrhtwh`
+- **Monero (XMR):** `46GxGR9YpQdG5weXhA9gcGixGGiUENpigZFrxmnct7xjTxgMRMSErsyUEda18ejQQVYCFTrn2ZwsFGc2DF1QVLnbLBiFzQz`
+
 ## Install
 
 ```bash
